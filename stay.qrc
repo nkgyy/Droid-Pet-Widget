@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file>stay.gif</file>
+    </qresource>
+</RCC>
